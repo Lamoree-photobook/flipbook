@@ -620,7 +620,7 @@ html, body {
 /* Touch screens: bigger things to tap */
 @media (pointer: coarse) {
   .ctrl-btn { width: 36px; height: 36px; }
-  #btn-split { height: 36px; }
+  #btn-split, #btn-bleed { height: 36px; }
   #scrubber::-webkit-slider-thumb { width: 24px; height: 24px; }
   #scrubber::-moz-range-thumb { width: 24px; height: 24px; }
 }
@@ -636,7 +636,7 @@ html, body {
 #reader-screen.ui-hidden .controls { display: none; }
 
 /* Split-mode pill button */
-#btn-split {
+#btn-split, #btn-bleed {
   width: auto; min-width: 52px; padding: 0 .8rem; border-radius: 15px;
   font: 400 .62rem var(--font-body); letter-spacing: .08em;
   text-transform: uppercase;
